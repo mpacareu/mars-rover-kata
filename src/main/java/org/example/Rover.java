@@ -9,14 +9,11 @@ public class Rover {
     }
 
     public void receiveCommands(String commands) {
-        if(commands.equals("b")) {
-            position.x -= 1;
-        }
-        else if(commands.equals("f")) {
-            position.x += 1;
-        }
-        else if(commands.equals("l")) {
-            position.y -= 1;
+        switch (commands) {
+            case "b" -> position.x -= 1;
+            case "f" -> position.x += 1;
+            case "l" -> position.y -= 1;
+            case "r" -> position.y += 1;
         }
     }
 }

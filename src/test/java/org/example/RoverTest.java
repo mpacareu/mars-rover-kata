@@ -38,6 +38,15 @@ public class RoverTest {
                 new RoverPosition(1,0);
         Rover rover = new Rover(1,1);
         rover.receiveCommands("l");
-        assertEquals(destinedPosition.x, rover.position.x);
+        assertEquals(destinedPosition.y, rover.position.y);
+    }
+
+    @Test
+    public void testReceiveRightCommand() {
+        RoverPosition destinedPosition =
+                new RoverPosition(1,2);
+        Rover rover = new Rover(1,1);
+        rover.receiveCommands("r");
+        assertEquals(destinedPosition.y, rover.position.y);
     }
 }
