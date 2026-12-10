@@ -2,5 +2,7 @@ package org.example;
 
 public class Rover {
 
-    public void receiveCommands(String commands) {}
+  public void receiveCommands(String commands) {
+
+  }
 }
