@@ -24,6 +24,9 @@ public class Rover {
     }
 
     public void receiveCommands(String commands) {
+        if (commands == null || commands.isEmpty()) {
+            return;
+        }
         y++;
     }
 }

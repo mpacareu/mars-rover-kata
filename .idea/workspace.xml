@@ -5,9 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="829f3cbc-4c50-4eef-b5e3-34a6a5d6b95e" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/org/example/RoverTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/org/example/RoverTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/org/example/RoverTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/org/example/RoverTest.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,60 +30,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000000062158681" />
-      <entry key="S2" value="1.0255612144749082" />
-      <entry key="S5" value="1.5870079780492539" />
-      <entry key="S10" value="3.0167921748552016" />
-      <entry key="S30" value="6.757184147986881" />
-      <entry key="S60" value="10.371804637879016" />
-      <entry key="M2" value="17.48358490661977" />
-      <entry key="M5" value="37.38667510027467" />
-      <entry key="M10" value="59.95309458025708" />
-      <entry key="M15" value="73.24322187240158" />
-      <entry key="M30" value="91.91946505439677" />
-      <entry key="H1" value="104.15129415009801" />
-      <entry key="H2" value="111.20800175604225" />
-      <entry key="H4" value="115.00637571987708" />
-      <entry key="D1" value="118.32031803040759" />
-      <entry key="W1" value="118.90255080168717" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000370206" />
+      <entry key="S30" value="1.0015585881906186" />
+      <entry key="S60" value="1.157520521598463" />
+      <entry key="M2" value="3.154625987344044" />
+      <entry key="M5" value="17.18129988066464" />
+      <entry key="M10" value="40.44208695299021" />
+      <entry key="M15" value="56.402959067439106" />
+      <entry key="M30" value="80.94480520804711" />
+      <entry key="H1" value="98.130595404463" />
+      <entry key="H2" value="108.39442257782882" />
+      <entry key="H4" value="114.0172569977695" />
+      <entry key="D1" value="118.97676114393292" />
+      <entry key="W1" value="119.85316824886414" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="7.27842921839586E-33" />
-      <entry key="MS500" value="3.7360057208506606E-7" />
-      <entry key="S2" value="0.024723705727651587" />
-      <entry key="S5" value="0.23101768263324632" />
-      <entry key="S10" value="0.5352651466142634" />
-      <entry key="S30" value="1.1707810697284387" />
-      <entry key="S60" value="1.5679411657603617" />
-      <entry key="M2" value="2.078561630203453" />
-      <entry key="M5" value="2.8795158892275756" />
-      <entry key="M10" value="3.3514208038528155" />
-      <entry key="M15" value="3.5448755254020288" />
-      <entry key="M30" value="3.7601731729569696" />
-      <entry key="H1" value="3.876839952474898" />
-      <entry key="H2" value="3.937584581955834" />
-      <entry key="H4" value="3.968580398717712" />
-      <entry key="D1" value="3.9947337083192096" />
-      <entry key="W1" value="3.999246942037936" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.2405009677748705E-225" />
+      <entry key="S2" value="6.880150947999507E-57" />
+      <entry key="S5" value="3.478876274291507E-23" />
+      <entry key="S10" value="6.568494577283401E-12" />
+      <entry key="S30" value="2.7004821965998725E-4" />
+      <entry key="S60" value="0.023812915774007577" />
+      <entry key="M2" value="0.25615587012917856" />
+      <entry key="M5" value="1.2462811948310373" />
+      <entry key="M10" value="2.2048408291029755" />
+      <entry key="M15" value="2.681430289551729" />
+      <entry key="M30" value="3.270322686089115" />
+      <entry key="H1" value="3.6155073822608137" />
+      <entry key="H2" value="3.802555714094847" />
+      <entry key="H4" value="3.899940920933401" />
+      <entry key="D1" value="3.9831345316268947" />
+      <entry key="W1" value="3.9975859766336113" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.8911724825301997E-10" />
-      <entry key="MS500" value="0.011359270471079064" />
-      <entry key="S2" value="0.36430326953007724" />
-      <entry key="S5" value="1.3796811138060066" />
-      <entry key="S10" value="3.2363095610262653" />
-      <entry key="S30" value="7.754995069682714" />
-      <entry key="S60" value="11.82636095856362" />
-      <entry key="M2" value="19.481953934372367" />
-      <entry key="M5" value="40.21457340575732" />
-      <entry key="M10" value="63.2716423551151" />
-      <entry key="M15" value="76.76404521077365" />
-      <entry key="M30" value="95.66634555013647" />
-      <entry key="H1" value="108.02112638249123" />
-      <entry key="H2" value="115.14198573022328" />
-      <entry key="H4" value="118.97313076905206" />
-      <entry key="D1" value="122.31474395941848" />
-      <entry key="W1" value="122.90175368719711" />
+      <entry key="MS100" value="0.002762135864009952" />
+      <entry key="MS500" value="0.3077861033362291" />
+      <entry key="S2" value="0.7448387315613512" />
+      <entry key="S5" value="0.8888426811665702" />
+      <entry key="S10" value="0.9427845359579539" />
+      <entry key="S30" value="0.9823411618260549" />
+      <entry key="S60" value="1.1698398884732533" />
+      <entry key="M2" value="3.396001395947257" />
+      <entry key="M5" value="18.403278516521805" />
+      <entry key="M10" value="42.624319717680834" />
+      <entry key="M15" value="59.06554127143193" />
+      <entry key="M30" value="84.20323963303504" />
+      <entry key="H1" value="101.73940380127411" />
+      <entry key="H2" value="112.19341933077636" />
+      <entry key="H4" value="117.91536322580433" />
+      <entry key="D1" value="122.95958197079169" />
+      <entry key="W1" value="123.85070921310256" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -99,6 +97,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "JUnit.RoverTest.doesNotMoveWithoutCommands.executor": "Run",
     "JUnit.RoverTest.executor": "Run",
     "JUnit.RoverTest.movesForwardFacingNorth.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -116,7 +115,7 @@
     "settings.editor.selected.configurable": "preferences.accessibility"
   }
 }]]></component>
-  <component name="RunManager" selected="JUnit.RoverTest.movesForwardFacingNorth">
+  <component name="RunManager" selected="JUnit.RoverTest.doesNotMoveWithoutCommands">
     <configuration name="RoverTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="mars-rover-kata" />
       <extension name="coverage">
@@ -128,6 +127,22 @@
       <option name="PACKAGE_NAME" value="org.example" />
       <option name="MAIN_CLASS_NAME" value="org.example.RoverTest" />
       <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RoverTest.doesNotMoveWithoutCommands" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mars-rover-kata" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example" />
+      <option name="MAIN_CLASS_NAME" value="org.example.RoverTest" />
+      <option name="METHOD_NAME" value="doesNotMoveWithoutCommands(java.lang.String)" />
+      <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -150,6 +165,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.RoverTest.doesNotMoveWithoutCommands" />
         <item itemvalue="JUnit.RoverTest.movesForwardFacingNorth" />
         <item itemvalue="JUnit.RoverTest" />
       </list>
@@ -170,7 +186,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1796926023490</updated>
-      <workItem from="1796926024504" duration="3130000" />
+      <workItem from="1796926024504" duration="3587000" />
     </task>
     <servers />
   </component>

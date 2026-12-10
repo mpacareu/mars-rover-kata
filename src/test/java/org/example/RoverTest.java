@@ -1,6 +1,8 @@
 package org.example;
 
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.NullAndEmptySource;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
@@ -27,5 +29,16 @@ public class RoverTest {
 
         assertEquals(0, rover.getX());
         assertEquals(1, rover.getY());
+    }
+
+    @ParameterizedTest
+    @NullAndEmptySource
+    public void doesNotMoveWithoutCommands(String commands) {
+        Rover rover = new Rover(0, 0, 'N');
+
+        rover.receiveCommands(commands);
+
+        assertEquals(0, rover.getX());
+        assertEquals(0, rover.getY());
     }
 }
