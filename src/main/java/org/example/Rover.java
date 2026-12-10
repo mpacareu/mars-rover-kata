@@ -36,7 +36,12 @@ public class Rover {
                     case 'W' -> x--;
                 }
             } else if (command == 'b') {
-                y--;
+                switch (direction) {
+                    case 'N' -> y--;
+                    case 'S' -> y++;
+                    case 'E' -> x--;
+                    case 'W' -> x++;
+                }
             }
         }
     }

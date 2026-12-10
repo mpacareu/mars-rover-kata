@@ -61,17 +61,22 @@ public class RoverTest {
     }
 
     @ParameterizedTest
-    @CsvSource({
-            "N, 5, 6",
-            "E, 6, 5",
-            "S, 5, 4",
-            "W, 4, 5"
-    })
-
+    @CsvSource({"N, 5, 6", "E, 6, 5", "S, 5, 4", "W, 4, 5"})
     public void movesForwardInEachDirection(char direction, int expectedX, int expectedY) {
         Rover rover = new Rover(5, 5, direction);
 
         rover.receiveCommands("f");
+
+        assertEquals(expectedX, rover.getX());
+        assertEquals(expectedY, rover.getY());
+    }
+
+    @ParameterizedTest
+    @CsvSource({"N, 5, 4", "E, 4, 5", "S, 5, 6", "W, 6, 5"})
+    public void movesBackwardInEachDirection(char direction, int expectedX, int expectedY) {
+        Rover rover = new Rover(5, 5, direction);
+
+        rover.receiveCommands("b");
 
         assertEquals(expectedX, rover.getX());
         assertEquals(expectedY, rover.getY());

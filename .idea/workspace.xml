@@ -8,13 +8,20 @@
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Rover.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Rover.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/org/example/RoverTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/org/example/RoverTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/example/Rover.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/example/Rover.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-org.example.RoverTest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/surefire-reports/TEST-org.example.RoverTest.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/surefire-reports/org.example.RoverTest.txt" beforeDir="false" afterPath="$PROJECT_DIR$/target/surefire-reports/org.example.RoverTest.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/org/example/RoverTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/org/example/RoverTest.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/Users/usuario/Projects/mars-rover-kata" value="3NIT1c6b2InEKEGAbAN2fjjshRh" />
+    </persistenceIdMap>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -34,60 +41,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.00000000018851" />
-      <entry key="S2" value="1.0061605246189185" />
-      <entry key="S5" value="1.2440137577987953" />
-      <entry key="S10" value="1.8935221997322182" />
-      <entry key="S30" value="4.4403602105211" />
-      <entry key="S60" value="8.706051290670702" />
-      <entry key="M2" value="15.132973804963548" />
-      <entry key="M5" value="22.924866841996373" />
-      <entry key="M10" value="28.739333185075065" />
-      <entry key="M15" value="35.83057962753948" />
-      <entry key="M30" value="60.42792198340743" />
-      <entry key="H1" value="93.57612032023496" />
-      <entry key="H2" value="121.85413302355725" />
-      <entry key="H4" value="140.49071847191092" />
-      <entry key="D1" value="158.94601751006854" />
-      <entry key="W1" value="162.41297163507465" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000314516304" />
+      <entry key="S60" value="1.000732712671519" />
+      <entry key="M2" value="1.1388291040014016" />
+      <entry key="M5" value="4.51017943855809" />
+      <entry key="M10" value="12.245737332037027" />
+      <entry key="M15" value="20.16878850973015" />
+      <entry key="M30" value="45.198555492030174" />
+      <entry key="H1" value="81.02952575570714" />
+      <entry key="H2" value="113.68934850354017" />
+      <entry key="H4" value="136.10422653753935" />
+      <entry key="D1" value="158.913721260603" />
+      <entry key="W1" value="163.2618629651955" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.667739739868071E-200" />
-      <entry key="S10" value="1.438170886031544E-100" />
-      <entry key="S30" value="7.554798187966138E-34" />
-      <entry key="S60" value="3.982936205442995E-17" />
-      <entry key="M2" value="1.0476101559003384E-8" />
-      <entry key="M5" value="0.0013813196721637103" />
-      <entry key="M10" value="0.0734034242299077" />
-      <entry key="M15" value="0.27749759859383966" />
-      <entry key="M30" value="1.052051418351638" />
-      <entry key="H1" value="2.0506542016698974" />
-      <entry key="H2" value="2.86376367298619" />
-      <entry key="H4" value="3.3844556149787506" />
-      <entry key="D1" value="3.8901239638708316" />
-      <entry key="W1" value="3.9841151267233204" />
+      <entry key="S5" value="2.1060954400686857E-249" />
+      <entry key="S10" value="5.110758715530676E-125" />
+      <entry key="S30" value="5.3511586767186634E-42" />
+      <entry key="S60" value="3.3520912410749014E-21" />
+      <entry key="M2" value="9.610720348878773E-11" />
+      <entry key="M5" value="2.1150307850087465E-4" />
+      <entry key="M10" value="0.028722852504814236" />
+      <entry key="M15" value="0.1484567884387469" />
+      <entry key="M30" value="0.7694977994982497" />
+      <entry key="H1" value="1.753790205096826" />
+      <entry key="H2" value="2.648376830308501" />
+      <entry key="H4" value="3.2546937127647873" />
+      <entry key="D1" value="3.86485903153237" />
+      <entry key="W1" value="3.980408314814249" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.2555771988048445E-7" />
-      <entry key="MS500" value="0.046843737569179734" />
-      <entry key="S2" value="0.4691814187832854" />
-      <entry key="S5" value="0.9460370935611159" />
-      <entry key="S10" value="1.690341339241389" />
-      <entry key="S30" value="4.317438480472692" />
-      <entry key="S60" value="8.609549777096428" />
-      <entry key="M2" value="15.061898417215504" />
-      <entry key="M5" value="22.88735523506589" />
-      <entry key="M10" value="28.789465337293468" />
-      <entry key="M15" value="36.08982809823938" />
-      <entry key="M30" value="61.46684840552312" />
-      <entry key="H1" value="95.61784503243638" />
-      <entry key="H2" value="124.71249244248474" />
-      <entry key="H4" value="143.87217389897367" />
-      <entry key="D1" value="162.83559342095552" />
-      <entry key="W1" value="166.3970071960798" />
+      <entry key="MS100" value="0.006389859832482662" />
+      <entry key="MS500" value="0.36399738724977165" />
+      <entry key="S2" value="0.7767380252442785" />
+      <entry key="S5" value="0.9038780221665957" />
+      <entry key="S10" value="0.9507249981811753" />
+      <entry key="S30" value="0.9832976123625231" />
+      <entry key="S60" value="0.992338216227889" />
+      <entry key="M2" value="1.1339750462971625" />
+      <entry key="M5" value="4.50275285601309" />
+      <entry key="M10" value="12.264512287149833" />
+      <entry key="M15" value="20.30692101423359" />
+      <entry key="M30" value="45.9581726423391" />
+      <entry key="H1" value="82.77553880095795" />
+      <entry key="H2" value="116.33265736104339" />
+      <entry key="H4" value="139.35600000129367" />
+      <entry key="D1" value="162.77802995014298" />
+      <entry key="W1" value="167.24219095282982" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -95,6 +102,24 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3NIE8hVWSgLU5lMPGeeBonmMzwW" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="true" />
+        <option name="fusionTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="fusion" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -104,12 +129,14 @@
     "JUnit.RoverTest.doesNotMoveWithoutCommands.executor": "Run",
     "JUnit.RoverTest.executesMultipleCommands.executor": "Run",
     "JUnit.RoverTest.executor": "Run",
+    "JUnit.RoverTest.movesBackwardInEachDirection.executor": "Run",
     "JUnit.RoverTest.movesForwardFacingNorth.executor": "Run",
     "JUnit.RoverTest.movesForwardInEachDirection.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
     "git-widget-placeholder": "feature/alexizquierdo",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/usuario/Projects/mars-rover-kata",
@@ -121,22 +148,7 @@
     "settings.editor.selected.configurable": "preferences.accessibility"
   }
 }]]></component>
-  <component name="RunManager" selected="JUnit.RoverTest.movesForwardInEachDirection">
-    <configuration name="RoverTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="mars-rover-kata" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="org.example.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="org.example" />
-      <option name="MAIN_CLASS_NAME" value="org.example.RoverTest" />
-      <option name="TEST_OBJECT" value="class" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="JUnit.RoverTest.movesBackwardInEachDirection">
     <configuration name="RoverTest.doesNotMoveWithoutCommands" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="mars-rover-kata" />
       <extension name="coverage">
@@ -164,6 +176,22 @@
       <option name="PACKAGE_NAME" value="org.example" />
       <option name="MAIN_CLASS_NAME" value="org.example.RoverTest" />
       <option name="METHOD_NAME" value="executesMultipleCommands" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RoverTest.movesBackwardInEachDirection" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mars-rover-kata" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example" />
+      <option name="MAIN_CLASS_NAME" value="org.example.RoverTest" />
+      <option name="METHOD_NAME" value="movesBackwardInEachDirection(char,int,int)" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -203,11 +231,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.RoverTest.movesBackwardInEachDirection" />
         <item itemvalue="JUnit.RoverTest.movesForwardInEachDirection" />
         <item itemvalue="JUnit.RoverTest.executesMultipleCommands" />
         <item itemvalue="JUnit.RoverTest.doesNotMoveWithoutCommands" />
         <item itemvalue="JUnit.RoverTest.movesForwardFacingNorth" />
-        <item itemvalue="JUnit.RoverTest" />
       </list>
     </recent_temporary>
   </component>
