@@ -3,7 +3,7 @@ package org.example;
 public class Rover {
 
     private final int x;
-    private final int y;
+    private int y;
     private final char direction;
 
     public Rover(int x, int y, char direction) {
@@ -23,5 +23,7 @@ public class Rover {
         return direction;
     }
 
-    public void receiveCommands(String commands) {}
+    public void receiveCommands(String commands) {
+        y++;
+    }
 }
