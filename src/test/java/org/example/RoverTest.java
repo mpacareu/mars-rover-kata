@@ -8,9 +8,6 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class RoverTest {
 
-    @Test
-    public void testReceiveCommands() {
-    }
 
     @Test
     public void startsAtGivenPositionAndDirection() {
@@ -40,5 +37,15 @@ public class RoverTest {
 
         assertEquals(0, rover.getX());
         assertEquals(0, rover.getY());
+    }
+
+    @Test
+    public void executesMultipleCommands() {
+        Rover rover = new Rover(0, 0, 'N');
+
+        rover.receiveCommands("ff");
+
+        assertEquals(0, rover.getX());
+        assertEquals(2, rover.getY());
     }
 }

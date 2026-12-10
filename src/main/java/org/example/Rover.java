@@ -27,6 +27,8 @@ public class Rover {
         if (commands == null || commands.isEmpty()) {
             return;
         }
-        y++;
+        for (char command : commands.toCharArray()) {
+            y++;
+        }
     }
 }
