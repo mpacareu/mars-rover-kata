@@ -9,7 +9,6 @@ public class RoverTest {
     public void testReceiveCommands() {
         RoverPosition destinedPosition =
                 new RoverPosition(2,1);
-        RoverPosition roverPosition = new RoverPosition(1, 1);
         Rover rover = new Rover(1,1);
         rover.receiveCommands("f");
         assertEquals(destinedPosition.x, rover.position.x);
@@ -19,7 +18,6 @@ public class RoverTest {
     public void testReceiveForwardCommand() {
         RoverPosition destinedPosition =
                 new RoverPosition(2,1);
-        RoverPosition roverPosition = new RoverPosition(1, 1);
         Rover rover = new Rover(1,1);
         rover.receiveCommands("f");
         assertEquals(destinedPosition.x, rover.position.x);
@@ -29,9 +27,17 @@ public class RoverTest {
     public void testReceiveBackwardCommand() {
         RoverPosition destinedPosition =
                 new RoverPosition(0,1);
-        RoverPosition roverPosition = new RoverPosition(1, 1);
         Rover rover = new Rover(1,1);
         rover.receiveCommands("b");
+        assertEquals(destinedPosition.x, rover.position.x);
+    }
+
+    @Test
+    public void testReceiveLeftCommand() {
+        RoverPosition destinedPosition =
+                new RoverPosition(1,0);
+        Rover rover = new Rover(1,1);
+        rover.receiveCommands("l");
         assertEquals(destinedPosition.x, rover.position.x);
     }
 }

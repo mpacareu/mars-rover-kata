@@ -15,5 +15,8 @@ public class Rover {
         else if(commands.equals("f")) {
             position.x += 1;
         }
+        else if(commands.equals("l")) {
+            position.y -= 1;
+        }
     }
 }
