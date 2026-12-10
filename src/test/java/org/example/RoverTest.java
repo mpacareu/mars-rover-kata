@@ -48,4 +48,14 @@ public class RoverTest {
         assertEquals(0, rover.getX());
         assertEquals(2, rover.getY());
     }
+
+    @Test
+    public void movesBackwardFacingNorth() {
+        Rover rover = new Rover(5, 5, 'N');
+
+        rover.receiveCommands("b");
+
+        assertEquals(5, rover.getX());
+        assertEquals(4, rover.getY());
+    }
 }

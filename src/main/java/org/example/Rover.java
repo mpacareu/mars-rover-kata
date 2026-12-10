@@ -28,7 +28,11 @@ public class Rover {
             return;
         }
         for (char command : commands.toCharArray()) {
-            y++;
+            if (command == 'f') {
+                y++;
+            } else if (command == 'b') {
+                y--;
+            }
         }
     }
 }
