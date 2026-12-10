@@ -2,7 +2,7 @@ package org.example;
 
 public class Rover {
 
-    private final int x;
+    private int x;
     private int y;
     private final char direction;
 
@@ -29,7 +29,12 @@ public class Rover {
         }
         for (char command : commands.toCharArray()) {
             if (command == 'f') {
-                y++;
+                switch (direction) {
+                    case 'N' -> y++;
+                    case 'S' -> y--;
+                    case 'E' -> x++;
+                    case 'W' -> x--;
+                }
             } else if (command == 'b') {
                 y--;
             }

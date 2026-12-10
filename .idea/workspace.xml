@@ -5,6 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="829f3cbc-4c50-4eef-b5e3-34a6a5d6b95e" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Rover.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Rover.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/org/example/RoverTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/org/example/RoverTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-org.example.RoverTest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/surefire-reports/TEST-org.example.RoverTest.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/surefire-reports/org.example.RoverTest.txt" beforeDir="false" afterPath="$PROJECT_DIR$/target/surefire-reports/org.example.RoverTest.txt" afterDir="false" />
@@ -17,81 +19,81 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "AlexIzquierdo21"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;AlexIzquierdo21&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/mpacareu/mars-rover-kata.git",
-    "accountId": "617b360e-0f68-4c21-89f1-56e5b5200d70"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/mpacareu/mars-rover-kata.git&quot;,
+    &quot;accountId&quot;: &quot;617b360e-0f68-4c21-89f1-56e5b5200d70&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000018681100142" />
-      <entry key="MS500" value="1.0812773847360364" />
-      <entry key="S2" value="2.1712187639981613" />
-      <entry key="S5" value="3.80712831570292" />
-      <entry key="S10" value="5.3916464652574545" />
-      <entry key="S30" value="7.431845508194369" />
-      <entry key="S60" value="8.282202595498125" />
-      <entry key="M2" value="9.229266667862673" />
-      <entry key="M5" value="13.601429109648407" />
-      <entry key="M10" value="28.504215569203076" />
-      <entry key="M15" value="43.52234957134575" />
-      <entry key="M30" value="72.78371078945138" />
-      <entry key="H1" value="97.0975287256967" />
-      <entry key="H2" value="112.95459399197028" />
-      <entry key="H4" value="122.03839381035071" />
-      <entry key="D1" value="130.27498780831834" />
-      <entry key="W1" value="131.75193209783987" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.00000000018851" />
+      <entry key="S2" value="1.0061605246189185" />
+      <entry key="S5" value="1.2440137577987953" />
+      <entry key="S10" value="1.8935221997322182" />
+      <entry key="S30" value="4.4403602105211" />
+      <entry key="S60" value="8.706051290670702" />
+      <entry key="M2" value="15.132973804963548" />
+      <entry key="M5" value="22.924866841996373" />
+      <entry key="M10" value="28.739333185075065" />
+      <entry key="M15" value="35.83057962753948" />
+      <entry key="M30" value="60.42792198340743" />
+      <entry key="H1" value="93.57612032023496" />
+      <entry key="H2" value="121.85413302355725" />
+      <entry key="H4" value="140.49071847191092" />
+      <entry key="D1" value="158.94601751006854" />
+      <entry key="W1" value="162.41297163507465" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="9.676804094328351E-167" />
-      <entry key="S5" value="3.987425448827543E-67" />
-      <entry key="S10" value="7.032223127931212E-34" />
-      <entry key="S30" value="1.2822821123104252E-11" />
-      <entry key="S60" value="5.1890004531327034E-6" />
-      <entry key="M2" value="0.0037812890677907203" />
-      <entry key="M5" value="0.23081831618854978" />
-      <entry key="M10" value="0.948864843445786" />
-      <entry key="M15" value="1.5284500590979089" />
-      <entry key="M30" value="2.469067586411709" />
-      <entry key="H1" value="3.1415244070402646" />
-      <entry key="H2" value="3.54455058566696" />
-      <entry key="H4" value="3.765310752162705" />
-      <entry key="D1" value="3.9598807525432838" />
-      <entry key="W1" value="3.9942435834831413" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.667739739868071E-200" />
+      <entry key="S10" value="1.438170886031544E-100" />
+      <entry key="S30" value="7.554798187966138E-34" />
+      <entry key="S60" value="3.982936205442995E-17" />
+      <entry key="M2" value="1.0476101559003384E-8" />
+      <entry key="M5" value="0.0013813196721637103" />
+      <entry key="M10" value="0.0734034242299077" />
+      <entry key="M15" value="0.27749759859383966" />
+      <entry key="M30" value="1.052051418351638" />
+      <entry key="H1" value="2.0506542016698974" />
+      <entry key="H2" value="2.86376367298619" />
+      <entry key="H4" value="3.3844556149787506" />
+      <entry key="D1" value="3.8901239638708316" />
+      <entry key="W1" value="3.9841151267233204" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.049068581956689E-6" />
-      <entry key="MS500" value="0.1169007057127372" />
-      <entry key="S2" value="1.5279006156410828" />
-      <entry key="S5" value="3.4185972384727816" />
-      <entry key="S10" value="5.140347262721498" />
-      <entry key="S30" value="7.322979467983806" />
-      <entry key="S60" value="8.2216202559" />
-      <entry key="M2" value="9.198073691116894" />
-      <entry key="M5" value="13.810997033068311" />
-      <entry key="M10" value="29.434157310017877" />
-      <entry key="M15" value="45.033705994280645" />
-      <entry key="M30" value="75.24050582927606" />
-      <entry key="H1" value="100.23155099701084" />
-      <entry key="H2" value="116.49497787871451" />
-      <entry key="H4" value="125.80150642464561" />
-      <entry key="D1" value="134.23448525211907" />
-      <entry key="W1" value="135.74612049398252" />
+      <entry key="MS100" value="2.2555771988048445E-7" />
+      <entry key="MS500" value="0.046843737569179734" />
+      <entry key="S2" value="0.4691814187832854" />
+      <entry key="S5" value="0.9460370935611159" />
+      <entry key="S10" value="1.690341339241389" />
+      <entry key="S30" value="4.317438480472692" />
+      <entry key="S60" value="8.609549777096428" />
+      <entry key="M2" value="15.061898417215504" />
+      <entry key="M5" value="22.88735523506589" />
+      <entry key="M10" value="28.789465337293468" />
+      <entry key="M15" value="36.08982809823938" />
+      <entry key="M30" value="61.46684840552312" />
+      <entry key="H1" value="95.61784503243638" />
+      <entry key="H2" value="124.71249244248474" />
+      <entry key="H4" value="143.87217389897367" />
+      <entry key="D1" value="162.83559342095552" />
+      <entry key="W1" value="166.3970071960798" />
     </decayedShown>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 3,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NIE8hVWSgLU5lMPGeeBonmMzwW" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -103,6 +105,7 @@
     "JUnit.RoverTest.executesMultipleCommands.executor": "Run",
     "JUnit.RoverTest.executor": "Run",
     "JUnit.RoverTest.movesForwardFacingNorth.executor": "Run",
+    "JUnit.RoverTest.movesForwardInEachDirection.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -118,7 +121,7 @@
     "settings.editor.selected.configurable": "preferences.accessibility"
   }
 }]]></component>
-  <component name="RunManager" selected="JUnit.RoverTest.executesMultipleCommands">
+  <component name="RunManager" selected="JUnit.RoverTest.movesForwardInEachDirection">
     <configuration name="RoverTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="mars-rover-kata" />
       <extension name="coverage">
@@ -182,8 +185,25 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="RoverTest.movesForwardInEachDirection" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mars-rover-kata" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example" />
+      <option name="MAIN_CLASS_NAME" value="org.example.RoverTest" />
+      <option name="METHOD_NAME" value="movesForwardInEachDirection(char,int,int)" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.RoverTest.movesForwardInEachDirection" />
         <item itemvalue="JUnit.RoverTest.executesMultipleCommands" />
         <item itemvalue="JUnit.RoverTest.doesNotMoveWithoutCommands" />
         <item itemvalue="JUnit.RoverTest.movesForwardFacingNorth" />

@@ -2,6 +2,7 @@ package org.example;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 import org.junit.jupiter.params.provider.NullAndEmptySource;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -57,5 +58,22 @@ public class RoverTest {
 
         assertEquals(5, rover.getX());
         assertEquals(4, rover.getY());
+    }
+
+    @ParameterizedTest
+    @CsvSource({
+            "N, 5, 6",
+            "E, 6, 5",
+            "S, 5, 4",
+            "W, 4, 5"
+    })
+
+    public void movesForwardInEachDirection(char direction, int expectedX, int expectedY) {
+        Rover rover = new Rover(5, 5, direction);
+
+        rover.receiveCommands("f");
+
+        assertEquals(expectedX, rover.getX());
+        assertEquals(expectedY, rover.getY());
     }
 }
